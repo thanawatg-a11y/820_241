@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayMai</title>
+</head>
+<body>
+    <center>
+    <form>
+        <div style="width: 400px; margin: 0 auto; text-align: left;">
+            <h1 align="center" style="width: 230px;">เปิดบัญชีธุรกิจ</h1>
+        <label for="first_name"></label>
+        <input type="text" id="first_name" name="first_name" placeholder="ชื่อ" required><br><br>
+        <label for="last_name"></label>
+        <input type="text" id="last_name" name="last_name" placeholder="นามสกุล" required><br><br>
+        <label for="country">ประเทศ:</label>
+        <select id="country" name="country" required>
+            <option value="">-- เลือกประเทศ --</option>
+            <option value="thailand">ไทย</option>
+            <option value="usa">สหรัฐอเมริกา</option>
+            <option value="uk">สหราชอาณาจักร</option>
+            <option value="japan">ญี่ปุ่น</option>
+            <option value="china">จีน</option>
+        </select>
+        <p style="font-size: 10px;">เลือกประเทศที่ธุรกิจของคุณตั้งอยู่ หากเป็นผู้ขายทั่วไปเลือกประเทศที่คุณอยู่อาศัย</p>
+        <label for="phone-code">รหัส:</label>
+        <select id="phone-code" name="phone-code" required>
+            <option value="">-- เลือกรหัสประเทศ --</option>
+            <option value="+66">+66 (ไทย)</option>
+            <option value="+1">+1 (สหรัฐอเมริกา)</option>
+            <option value="+44">+44 (สหราชอาณาจักร)</option>
+            <option value="+81">+81 (ญี่ปุ่น)</option>
+            <option value="+86">+86 (จีน)</option>
+        </select> <label for="phone-number"></label>
+        <input type="tel" id="phone-number" name="phone-number" placeholder="หมายเลขโทรศัพท์" required pattern="[0-9]{9,10}" title="กรุณากรอกหมายเลขโทรศัพท์ที่ถูกต้อง (9-10 ตัวเลข)"><br><br>
+        <label for="email"></label>
+        <input type="email" id="email" name="email" placeholder="กรอกอีเมล" required><br><br>
+        <label for="password"></label>
+        <input type="password" id="password" name="password" placeholder="กรอกรหัสผ่าน" required><br>
+        </div>
+        <table>
+            <tr>
+                <td style="font-size: 10px;">ⓘ</td>
+                <td style="font-size: 10px;">ป้อนอักขระอย่างน้อย 8 ถึง 20 ตัว</td>
+            </tr>
+            <tr>
+                <td style="font-size: 10px;">ⓘ</td>
+                <td style="font-size: 10px;">ใช้ทั้งตัวอักษรพิมพ์เล็กและพิมพ์ใหญ่</td>
+            </tr>
+            <tr>
+                <td style="font-size: 10px;">ⓘ</td>
+                <td style="font-size: 10px;">ป้อนตัวเลขอย่างน้อย 1 ตัวหรือสัญลักษณ์อย่างน้อย 1 ตัว(เช่น!@#$%^)</td>
+            </tr>
+        </table>
+        <br>
+        <label for="terms" style="font-size: 11px;">
+            <input type="checkbox" id="terms" name="terms" required>ข้าพเจ้ายืนยันว่าข้าพเจ้าได้อ่าน ยินยอม และยอมรับ<spen style="color: DodgerBlue;">สัญญาสําหรับผู้ใช้บริการ</spen>และ<spen style="color: DodgerBlue;">คำชี้แจงความเป็นส่วนตัว</spen>ของ PayMai แล้ว<br> 
+        และข้าพเจ้ามีอายุถึงเกณฑ์ตามกฎหมาย ข้าพเจ้ายังยินยอมที่จะรับข่าวสารและข้อเสนอจาก PayMai ด้วย</label><br><br>
+        
+        <button type="submit">ยอมรับเเละเปิดบัญชี</button><br><br>
+        <p style="font-size: 10px;">หากคุณมีบัญชีอยู่แล้ว <a href="login.html" style="color: DodgerBlue;">เข้าสู่ระบบ</a></p>
+    </form>
+    </center>
+</body>
+</html>  
